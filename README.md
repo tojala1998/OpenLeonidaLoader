@@ -1,5 +1,15 @@
 # OpenLeonidaLoader
 
+## Current PS5 release
+
+[Leonida v0.5b (Loader 1.8)](https://github.com/tojala1998/OpenLeonidaLoader/releases/tag/v0.5b) is AlexZero's supplied PS5 binary for GTA VI `PPSA38500` build `01.002.001`. It is published as `LeonidaAutoload.elf` so the existing PLDMGR entry can update in place. The release includes the accompanying changelog, settings documentation and translation template.
+
+The loader can wait for Story Mode to start and the default menu shortcut is **R3 + D-pad Right**. Repeated game launches from a single load and firmware 13.60 are unverified. The version includes its own VI-Patches menu.
+
+## Open-source reconstruction
+
+The source below is for the earlier OpenLeonidaLoader reconstruction. Its autoload build is available as [v0.1.0-autoload.1](https://github.com/tojala1998/OpenLeonidaLoader/releases/tag/v0.1.0-autoload.1).
+
 Open-source reconstruction of **LeonidaLoader**, the GTA VI PS5 mod menu payload ("Made By AlexZero"), for **PPSA38500 01.002.001**.
 
 The original was released as a closed binary. This repository contains readable C for both the loader and the menu it injects. It rebuilds into a working payload with the same toolchain as the original, and it adds a few features on top.
