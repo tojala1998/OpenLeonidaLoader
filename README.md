@@ -6,6 +6,10 @@
 
 The loader can wait for Story Mode to start and the default menu shortcut is **R3 + D-pad Right**. Repeated game launches from a single load and firmware 13.60 are unverified. The version includes its own VI-Patches menu.
 
+### Leonida v0.5b Quiet
+
+[LeonidaAutoload-v0.5b-quiet.elf](LeonidaLoader/LeonidaAutoload-v0.5b-quiet.elf) is a variant of the v0.5b release. When the loader detects another title, it logs the reason and exits silently. The GTA VI title check, exit behavior, and other notifications are unchanged. The binary change was verified offline and still needs a PS5 test.
+
 ## Open-source reconstruction
 
 The source below is for the earlier OpenLeonidaLoader reconstruction. Its autoload build is available as [v0.1.0-autoload.1](https://github.com/tojala1998/OpenLeonidaLoader/releases/tag/v0.1.0-autoload.1).
