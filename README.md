@@ -1,3 +1,5 @@
+> **Leonida, the GTA VI PS5 mod menu, was created by AlexZero.** The open-source reconstruction in this repository comes from [bizkut](https://github.com/bizkut/OpenLeonidaLoader), and this fork (kept by tojala1998) builds on it. The patches ported from [VI-Patch](https://github.com/ZiZc3/VI-Patch) are by [ZiZc3](https://github.com/ZiZc3) and the VI-Patch contributors. See [Credits](#credits).
+
 # OpenLeonidaLoader
 
 ## Current PS5 release
@@ -110,6 +112,7 @@ It is a reconstruction, not the original source: it is not byte-identical code, 
 
 ## Credits
 
-- **AlexZero**: original LeonidaLoader.
-- **[VI-Patch](https://github.com/ZiZc3/VI-Patch)**: the No clothing and lens/screen patches.
+- **AlexZero**: creator of Leonida / LeonidaLoader, the original mod menu. The v0.5b binary is AlexZero's work.
+- **[bizkut](https://github.com/bizkut/OpenLeonidaLoader)**: the OpenLeonidaLoader open-source reconstruction this repository is forked from.
+- **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** by [ZiZc3](https://github.com/ZiZc3): the No clothing and lens/screen patches.
 - [ps5-payload-sdk](https://github.com/ps5-payload-dev/sdk), ps5debug-NG.
