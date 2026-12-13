@@ -10,6 +10,10 @@ The loader can wait for Story Mode to start and the default menu shortcut is **R
 
 [LeonidaAutoload-v0.5b-quiet.elf](LeonidaLoader/LeonidaAutoload-v0.5b-quiet.elf) is a variant of the v0.5b release. When the loader detects another title, it logs the reason and exits silently. The GTA VI title check, exit behavior, and other notifications are unchanged. The binary change was verified offline and still needs a PS5 test.
 
+### Leonida v0.6 Quiet
+
+[LeonidaAutoload-v0.6-quiet.elf](LeonidaLoader/LeonidaAutoload-v0.6-quiet.elf) is a variant of AlexZero's Leonida v0.6 (Loader 1.9, GTA VI `PPSA38500` build `01.002.001`). It makes the same change as the v0.5b Quiet build: when the loader detects another title, it logs the reason and exits (code 8) without showing the "not GTA VI" notification. The GTA VI title check, exit behavior, and other notifications are unchanged. The only difference from the original `LeonidaLoader_v0.6.elf` (sha256 `c4024da2a8e6e1958fb61c83de31e1427ddce7d9740f81f20db515cd6a8dccf0`) is the 2-byte call target at file offset `0xcdb0`. The binary change was verified offline and still needs a PS5 test. v0.6 has its own VI-Patches menu; its interaction with a separate VI-Patch payload is untested.
+
 ## Open-source reconstruction
 
 The source below is for the earlier OpenLeonidaLoader reconstruction. Its autoload build is available as [v0.1.0-autoload.1](https://github.com/tojala1998/OpenLeonidaLoader/releases/tag/v0.1.0-autoload.1).
